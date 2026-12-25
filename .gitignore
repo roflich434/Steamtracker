@@ -1,0 +1,44 @@
+Python
+
+pycache/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+Build & Compilers (Nuitka / PyInstaller)
+
+build/
+dist/
+dist_nuitka/
+*.build/
+*.dist/
+*.onefile-build/
+*.spec
+*.exe
+*.zip
+*.rar
+*.7z
+
+Local cache, databases & secrets
+
+.cache/
+cache/
+avatars/
+.env
+*.enc
+*.key
+.master.key
+*.db
+*.sqlite3
+
+IDE & OS
+
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
